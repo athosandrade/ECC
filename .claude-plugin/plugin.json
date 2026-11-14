@@ -1,6 +1,6 @@
 {
   "name": "ecc",
-  "version": "2.2.3",
+  "version": "2.2.3-trim.3",
   "description": "Harness-native ECC plugin for engineering teams - 68 agents, 293 skills, 94 legacy command shims, reusable hooks, rules, MCP conventions, and operator workflows for Claude Code plus adjacent agent harnesses",
   "author": {
     "name": "Affaan Mustafa",
@@ -37,10 +37,18 @@
     }
   },
   "mcpServers": {},
-  "skills": [
-    "./skills/"
-  ],
   "commands": [
-    "./commands/"
+    "./commands/code-review.md",
+    "./commands/review-pr.md",
+    "./commands/feature-dev.md",
+    "./commands/project-init.md",
+    "./commands/plan-prd.md",
+    "./commands/plan.md",
+    "./commands/jira.md",
+    "./commands/learn.md",
+    "./commands/orch-add-feature.md",
+    "./commands/orch-change-feature.md",
+    "./commands/orch-fix-defect.md",
+    "./commands/orch-refine-code.md"
   ]
 }
