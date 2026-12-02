@@ -12,7 +12,7 @@
       "name": "ecc",
       "source": "./",
       "description": "Harness-native ECC operator layer - 68 agents, 293 skills, 94 legacy command shims, reusable hooks, rules, selective install profiles, and production-ready workflows for Claude Code, Codex, OpenCode, Cursor, and related agent harnesses",
-      "version": "2.2.3",
+      "version": "2.2.3-trim.4",
       "author": {
         "name": "Affaan Mustafa",
         "email": "me@affaanmustafa.com"
@@ -41,7 +41,28 @@
         "security",
         "best-practices"
       ],
-      "strict": false
+      "strict": true,
+      "skills": [
+        "./skills/council",
+        "./skills/tdd-workflow",
+        "./skills/orch-pipeline",
+        "./skills/orch-add-feature",
+        "./skills/orch-change-feature",
+        "./skills/orch-fix-defect",
+        "./skills/orch-refine-code",
+        "./skills/orch-build-mvp",
+        "./skills/blueprint",
+        "./skills/product-lens",
+        "./skills/product-capability",
+        "./skills/agent-harness-construction",
+        "./skills/search-first",
+        "./skills/verification-loop",
+        "./skills/jira-integration",
+        "./skills/iterative-retrieval",
+        "./skills/continuous-learning-v2",
+        "./skills/plan-canvas",
+        "./skills/santa-method"
+      ]
     }
   ]
 }
